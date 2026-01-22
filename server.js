@@ -1,7 +1,7 @@
 import express from "express";
 import dotenv from "dotenv";
 import cors from "cors";
-import connectDB from "./config/connection.js";
+import connectDB from "./db/connection.js";
 import userRoutes from "./routes/userRoutes.js";
 
 // Load environment variables
